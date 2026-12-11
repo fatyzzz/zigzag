@@ -47,6 +47,7 @@ Every release of Zigzag, newest first. The app shows the notes for the version y
 - With Reduce motion on for your Mac, Settings › Appearance shows Reduce motion on, with a line saying why. Before, it showed off while motion was reduced.
 - Open All in Tabs on the Bookmarks page can be undone in one step with ⌘Z, as from a pinned folder in the sidebar.
 - Choosing a folder or an app for downloads opens on its window as a sheet, so other windows keep working. Before, it held up every window until it closed.
+- With many tabs open, Zigzag no longer holds a full-size picture of every tab's page in memory for as long as the tab is open. Only the 12 tabs you left last keep theirs ready; going back to an older one shows the page's color for a moment before the page. Before, each tab you had looked at kept about 16 MB on a Retina display, so a hundred tabs held more than 1.5 GB of pictures.
 
 ## [1.0.0] - 2026-11-30
 
